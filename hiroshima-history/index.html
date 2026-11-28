@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>広島旅行・歴史ガイド</title>
+<meta name="description" content="厳島神社から原爆ドームまで、広島の歴史を写真といっしょにたどる旅のガイド。">
+<meta name="theme-color" content="#fbf5ec">
+<meta property="og:title" content="広島旅行・歴史ガイド">
+<meta property="og:description" content="厳島神社から原爆ドームまで、歴史をたどる">
+<meta property="og:image" content="img/torii-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&family=Zen+Old+Mincho:wght@600;900&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+
+<!-- ===== ヘッダー ===== -->
+<header class="topbar" id="topbar">
+  <a href="#top" class="brand">
+    <span class="brand-mark" data-icon="torii"></span>
+    <span>広島<small>れきし旅</small></span>
+  </a>
+  <nav class="topnav" aria-label="章">
+    <a href="#ch1" data-nav="ch1">海と山</a>
+    <a href="#ch2" data-nav="ch2">たたら</a>
+    <a href="#ch3" data-nav="ch3">交易</a>
+    <a href="#ch4" data-nav="ch4">厳島</a>
+    <a href="#ch5" data-nav="ch5">毛利</a>
+    <a href="#ch6" data-nav="ch6">広島城</a>
+    <a href="#ch7" data-nav="ch7">近代</a>
+    <a href="#ch8" data-nav="ch8">原爆</a>
+  </nav>
+  <button class="stamp-btn" type="button" data-open="stamps">
+    <span class="icon" data-icon="stamp"></span>
+    <span class="stamp-count"><b id="stampNum">0</b>/8</span>
+  </button>
+</header>
+
+<main id="top">
+
+<!-- ===== ヒーロー ===== -->
+<section class="hero">
+  <div class="hero-photo">
+    <img src="img/torii-hero.webp" alt="海に立つ厳島神社の大鳥居" fetchpriority="high">
+    <span class="hero-shine"></span>
+  </div>
+  <span class="deco leaf l1" data-icon="momiji"></span>
+  <span class="deco leaf l2" data-icon="momiji"></span>
+  <span class="deco leaf l3" data-icon="momiji"></span>
+  <div class="hero-card">
+    <p class="kicker">HIROSHIMA <em>history</em> guide</p>
+    <h1><span class="nw">広島旅行<span class="dot">・</span></span><br class="sp"><span class="nw">歴史ガイド</span></h1>
+    <p class="hero-sub">厳島神社から原爆ドームまで、<br class="sp">歴史をたどる</p>
+    <div class="hero-meta">
+      <span><b>8</b>章</span>
+      <span><b>16</b>のおはなし</span>
+      <span><b>593</b>→<b>1945</b></span>
+    </div>
+    <a href="#toc" class="btn-primary">旅をはじめる <span class="icon" data-icon="down"></span></a>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c120-30 240-30 360 0s240 30 360 0 240-30 360 0 240 30 360 0v40H0z"/></svg>
+</section>
+
+<!-- ===== 目次 ===== -->
+<section class="toc" id="toc">
+  <div class="sec-head">
+    <p class="eyebrow">Contents</p>
+    <h2>もくじ</h2>
+    <p class="sec-lead">気になる章からどうぞ。読み終えるとスタンプがたまります。</p>
+  </div>
+  <div class="toc-grid">
+    <a class="toc-card" href="#ch1" style="--c:#3f8fb8"><img src="img/map.webp" alt="" loading="lazy"><span class="toc-no">01</span><span class="toc-title">安芸国・備後国と瀬戸内海</span><span class="toc-stamp" data-stamp-mark="ch1"></span></a>
+    <a class="toc-card" href="#ch2" style="--c:#d8732a"><img src="img/tatara.webp" alt="" loading="lazy"><span class="toc-no">02</span><span class="toc-title">たたら製鉄と中国山地</span><span class="toc-stamp" data-stamp-mark="ch2"></span></a>
+    <a class="toc-card" href="#ch3" style="--c:#c4932a"><img src="img/ship.webp" alt="" loading="lazy"><span class="toc-no">03</span><span class="toc-title">中国との交易と平清盛</span><span class="toc-stamp" data-stamp-mark="ch3"></span></a>
+    <a class="toc-card" href="#ch4" style="--c:#e2553a"><img src="img/torii-tide.webp" alt="" loading="lazy"><span class="toc-no">04</span><span class="toc-title">厳島神社の歴史と建築</span><span class="toc-stamp" data-stamp-mark="ch4"></span></a>
+    <a class="toc-card" href="#ch5" style="--c:#4f9668"><img src="img/motonari.webp" alt="" loading="lazy" style="object-position:50% 20%"><span class="toc-no">05</span><span class="toc-title">毛利元就・三本の矢・厳島の戦い</span><span class="toc-stamp" data-stamp-mark="ch5"></span></a>
+    <a class="toc-card" href="#ch6" style="--c:#4a68a8"><img src="img/castle.webp" alt="" loading="lazy"><span class="toc-no">06</span><span class="toc-title">広島城と戦国のその後</span><span class="toc-stamp" data-stamp-mark="ch6"></span></a>
+    <a class="toc-card" href="#ch7" style="--c:#5d6c84"><img src="img/kure.webp" alt="" loading="lazy"><span class="toc-no">07</span><span class="toc-title">阿部正弘・軍都広島・呉</span><span class="toc-stamp" data-stamp-mark="ch7"></span></a>
+    <a class="toc-card" href="#ch8" style="--c:#8a86a6"><img src="img/dome.webp" alt="" loading="lazy"><span class="toc-no">08</span><span class="toc-title">原爆ドームと戦後の復興</span><span class="toc-stamp" data-stamp-mark="ch8"></span></a>
+  </div>
+</section>
+
+<!-- ===== 年表 ===== -->
+<section class="timeline-sec" id="timeline">
+  <div class="sec-head">
+    <p class="eyebrow">Timeline</p>
+    <h2>ひと目でわかる年表</h2>
+    <p class="sec-lead">年をタップすると、そのおはなしへジャンプします。</p>
+  </div>
+  <div class="tl-scroll" tabindex="0" aria-label="年表（横にスクロール）">
+    <ol class="tl">
+      <li style="--c:#e2553a"><a href="#t05"><b>593</b><span>厳島神社が創建されたと伝わる</span></a></li>
+      <li style="--c:#c4932a"><a href="#t03"><b>894</b><span>遣唐使の派遣が停止</span></a></li>
+      <li style="--c:#e2553a"><a href="#t05"><b>1168</b><span>頃 清盛が社殿造営を支援</span></a></li>
+      <li style="--c:#4f9668"><a href="#t08"><b>1497</b><span>毛利元就が生まれる</span></a></li>
+      <li style="--c:#4f9668"><a href="#t10"><b>1555</b><span>厳島の戦い</span></a></li>
+      <li style="--c:#4a68a8"><a href="#t12"><b>1571</b><span>元就が死去</span></a></li>
+      <li style="--c:#4a68a8"><a href="#t12"><b>1582</b><span>本能寺の変・秀吉が毛利と講和</span></a></li>
+      <li style="--c:#4a68a8"><a href="#t11"><b>1589</b><span>広島城の築城を開始</span></a></li>
+      <li style="--c:#4a68a8"><a href="#t11"><b>1600</b><span>関ヶ原。毛利家は長州へ</span></a></li>
+      <li style="--c:#5d6c84"><a href="#t13"><b>1853</b><span>ペリー来航。阿部正弘が対応</span></a></li>
+      <li style="--c:#5d6c84"><a href="#t14"><b>1889</b><span>呉に鎮守府が開設</span></a></li>
+      <li style="--c:#5d6c84"><a href="#t15"><b>1894</b><span>広島城内に大本営</span></a></li>
+      <li style="--c:#5d6c84"><a href="#t14"><b>1941</b><span>戦艦大和が呉で完成</span></a></li>
+      <li style="--c:#8a86a6"><a href="#t16"><b>1945</b><span>8月6日 原爆投下</span></a></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== 第1章 ===== -->
+<section class="chapter" id="ch1" data-chapter="ch1" style="--c:#3f8fb8;--soft:#e3f1f7">
+  <header class="ch-head">
+    <span class="ch-no"><small>chapter</small>01</span>
+    <h2>安芸国・備後国と瀬戸内海</h2>
+    <span class="ch-icon" data-icon="wave"></span>
+  </header>
+
+  <article class="topic" id="t01">
+    <figure class="media natural tilt-l" data-zoom>
+      <img src="img/map.webp" alt="安芸国と備後国の地図" loading="lazy">
+      <figcaption>西が安芸国（あきのくに）、東が備後国（びんごのくに）</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">01</p>
+      <h3>安芸国と備後国</h3>
+      <ul class="points">
+        <li>現在の広島県西部は<mark>「安芸国」</mark>、東部は<mark>「備後国」</mark>。</li>
+        <li>瀬戸内海は古代から人・物・文化を運ぶ重要な航路。</li>
+        <li>山には森林や砂鉄などの資源があり、<b>海と山の両方</b>が地域を支えた。</li>
+      </ul>
+      <div class="duo">
+        <span><i data-icon="wave"></i>海<small>航路・交流</small></span>
+        <span class="plus">＋</span>
+        <span><i data-icon="mountain"></i>山<small>森林・砂鉄</small></span>
+      </div>
+    </div>
+  </article>
+  <div class="sentinel" data-done="ch1"></div>
+</section>
+
+<!-- ===== 第2章 ===== -->
+<section class="chapter" id="ch2" data-chapter="ch2" style="--c:#d8732a;--soft:#fbeadb">
+  <header class="ch-head">
+    <span class="ch-no"><small>chapter</small>02</span>
+    <h2>たたら製鉄と中国山地</h2>
+    <span class="ch-icon" data-icon="flame"></span>
+  </header>
+
+  <article class="topic reverse" id="t02">
+    <figure class="media wide natural tilt-r" data-zoom>
+      <img src="img/tatara.webp" alt="たたら製鉄の作業風景のイラスト" loading="lazy">
+      <figcaption>①水を引く → ②砂鉄を集める → ③炉で製錬する</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">02</p>
+      <h3>たたら製鉄：山が生んだ鉄</h3>
+      <ul class="points">
+        <li>中国山地では砂鉄と大量の木炭を使う<mark>「たたら製鉄」</mark>が発達。</li>
+        <li>砂鉄を集める<b>鉄穴流し（かんなながし）</b>や、炭づくりを含む大規模な生産活動だった。</li>
+        <li>備後を含む中国地方の山間部が鉄の供給地として重要だった。</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="topic furnace-topic">
+    <div class="body full">
+      <p class="topic-no">02<small>+</small></p>
+      <h3>たたら製鉄の炉の内部構造</h3>
+      <p class="lead">砂鉄と木炭を上から入れ、ふいごで空気を送り、炉底に鉄の塊<mark>「鉧（けら）」</mark>を育てる。</p>
+    </div>
+    <div class="furnace">
+      <div class="furnace-steps" role="tablist" aria-label="炉のしくみ">
+        <button type="button" class="fstep is-on" data-fstep="1"><b>1</b>砂鉄と木炭を交互に投入</button>
+        <button type="button" class="fstep" data-fstep="2"><b>2</b>ふいごで送風</button>
+        <button type="button" class="fstep" data-fstep="3"><b>3</b>高温で還元される</button>
+        <button type="button" class="fstep" data-fstep="4"><b>4</b>炉底に鉧ができる</button>
+      </div>
+      <div class="furnace-stage" data-step="1">
+        <svg viewBox="0 0 640 380" role="img" aria-label="たたら炉の模式断面図">
+          <defs>
+            <radialGradient id="glow" cx="50%" cy="60%" r="60%">
+              <stop offset="0" stop-color="#ffd27a"/><stop offset=".55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#f06a2a"/>
+            </radialGradient>
+          </defs>
+          <rect x="80" y="338" width="480" height="30" rx="6" fill="#6b5a4e"/>
+          <rect class="f-inner" x="198" y="92" width="244" height="232" rx="6" fill="#f3a061"/>
+          <rect class="f-heat" x="198" y="92" width="244" height="232" rx="6" fill="url(#glow)"/>
+          <g class="f-layers">
+            <rect x="210" y="108" width="220" height="14" rx="7" fill="#3a3330"/>
+            <rect x="210" y="132" width="220" height="12" rx="6" fill="#c94f22"/>
+            <rect x="210" y="154" width="220" height="14" rx="7" fill="#3a3330"/>
+            <rect x="210" y="178" width="220" height="12" rx="6" fill="#c94f22"/>
+            <rect x="210" y="200" width="220" height="14" rx="7" fill="#3a3330"/>
+          </g>
+          <g class="f-drop">
+            <circle cx="290" cy="58" r="7" fill="#3a3330"/><circle cx="320" cy="40" r="6" fill="#c94f22"/><circle cx="350" cy="62" r="7" fill="#3a3330"/>
+            <path d="M320 70v18" stroke="#3a3330" stroke-width="4" stroke-linecap="round"/>
+          </g>
+          <rect x="150" y="80" width="48" height="258" rx="6" fill="#9a6a48"/>
+          <rect x="442" y="80" width="48" height="258" rx="6" fill="#9a6a48"/>
+          <rect x="198" y="324" width="244" height="16" fill="#8a5c3e"/>
+          <g class="f-air">
+            <rect x="70" y="230" width="132" height="16" rx="8" fill="#7d8b90"/>
+            <rect x="438" y="230" width="132" height="16" rx="8" fill="#7d8b90"/>
+            <path class="air a1" d="M40 238h60" /><path class="air a2" d="M600 238h-60" />
+          </g>
+          <g class="f-kera">
+            <rect x="262" y="276" width="116" height="40" rx="12" fill="#4d4a4c"/>
+            <text x="320" y="302" text-anchor="middle" fill="#fff" font-size="17" font-weight="700">鉧（けら）</text>
+          </g>
+          <text x="320" y="28" text-anchor="middle" class="f-label">投入口（炉の上部）</text>
+        </svg>
+        <div class="furnace-note" aria-live="polite">
+          <p data-fnote="1"><b>① 砂鉄と木炭を交互に投入</b>炉の上の投入口から、砂鉄と木炭を重ねるように入れていきます。</p>
+          <p data-fnote="2"><b>② ふいごで送風</b>羽口（はぐち）から炉内へ空気を送り込みます。</p>
+          <p data-fnote="3"><b>③ 炭が燃えて高温に</b>砂鉄の酸化鉄が還元されます。</p>
+          <p data-fnote="4"><b>④ 炉底に鉧（けら）ができる</b>不純物はノロ（滓）として分離されます。</p>
+        </div>
+      </div>
+      <p class="fine">※模式断面図。実際の炉内は均一な層ではなく、操業中に状態が変化します。炉の形状・操業法は時代や地域で異なります。</p>
+    </div>
+  </article>
+  <div class="sentinel" data-done="ch2"></div>
+</section>
+
+<!-- ===== 第3章 ===== -->
+<section class="chapter" id="ch3" data-chapter="ch3" style="--c:#c4932a;--soft:#f8efd8">
+  <header class="ch-head">
+    <span class="ch-no"><small>chapter</small>03</span>
+    <h2>中国との交易と平清盛</h2>
+    <span class="ch-icon" data-icon="ship"></span>
+  </header>
+
+  <article class="topic" id="t03">
+    <figure class="media tilt-l" data-zoom>
+      <img src="img/ship.webp" alt="帆を張った木造船" loading="lazy">
+      <figcaption>大海原をこえた船</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">03</p>
+      <h3>遣唐使の後も<br>中国との交易は続いた</h3>
+      <ul class="points">
+        <li><span class="year">894</span>年に遣唐使の派遣は停止。</li>
+        <li>しかし中国との往来そのものは終わらず、<b>商人による交易</b>が続いた。</li>
+        <li>宋の時代には、陶磁器・銅銭・絹織物などが日本へ。日本からは硫黄・金・木材などが輸出された。</li>
+      </ul>
+      <div class="trade">
+        <div><small>宋 → 日本</small><span>陶磁器</span><span>銅銭</span><span>絹織物</span></div>
+        <i data-icon="swap"></i>
+        <div><small>日本 → 宋</small><span>硫黄</span><span>金</span><span>木材</span></div>
+      </div>
+      <aside class="memo">
+        <p class="memo-t"><span data-icon="note"></span>遣唐使ってなに？</p>
+        <p>7〜9世紀に、日本から唐（中国）へ派遣された公式の使節。政治の制度、仏教、そして鉄の技術など、多くの文化や知識が日本にもたらされた。</p>
+      </aside>
+    </div>
+  </article>
+
+  <article class="topic reverse" id="t04">
+    <figure class="media portrait tilt-r" data-zoom>
+      <img src="img/kiyomori.webp" alt="平清盛の肖像画" loading="lazy">
+      <figcaption>平清盛</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">04</p>
+      <h3><span class="q">Q</span>平清盛はなぜ貿易を重視した？</h3>
+      <ul class="points">
+        <li>平氏は瀬戸内海の交通と深く結びついていた。</li>
+        <li>清盛は<b>日宋貿易</b>を積極的に推進し、博多から瀬戸内海を通って畿内につながる流通を重視。</li>
+        <li><b>大輪田泊</b>（現在の神戸周辺）の整備にも関わった。</li>
+      </ul>
+      <div class="route">
+        <span>博多</span><i></i><span>瀬戸内海</span><i></i><span>大輪田泊</span><i></i><span>畿内</span>
+      </div>
+    </div>
+  </article>
+  <div class="sentinel" data-done="ch3"></div>
+</section>
+
+<!-- ===== 第4章 ===== -->
+<section class="chapter" id="ch4" data-chapter="ch4" style="--c:#e2553a;--soft:#fde6df">
+  <header class="ch-head">
+    <span class="ch-no"><small>chapter</small>04</span>
+    <h2>厳島神社の歴史と建築</h2>
+    <span class="ch-icon" data-icon="torii"></span>
+  </header>
+
+  <article class="topic" id="t05">
+    <figure class="media wide natural tilt-l" data-zoom>
+      <img src="img/nishikie.webp" alt="厳島神社を描いた歴史的な錦絵" loading="lazy">
+      <figcaption>厳島神社を描いた歴史的な錦絵</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">05</p>
+      <h3>厳島神社：海の神をまつる場所</h3>
+      <ul class="points">
+        <li>厳島神社は<span class="year">593</span>年創建と伝えられる古社。</li>
+        <li>平清盛は<span class="year">1168</span>年頃に大規模な社殿造営を支援。</li>
+        <li><b>海上交通の守護</b>への信仰と、<b>平家の繁栄</b>への祈りが重なった。</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="topic reverse" id="t06">
+    <figure class="media tilt-r" data-zoom>
+      <img src="img/torii-tide.webp" alt="水面に映る大鳥居" loading="lazy">
+      <figcaption>大鳥居</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">06</p>
+      <h3><span class="q">Q</span>なぜ社殿が海にある？</h3>
+      <ul class="points">
+        <li><b>島そのものを神聖な場所</b>として尊重した信仰が背景にある。</li>
+        <li>海に張り出す社殿は、<b>潮の満ち引き</b>によって景観が大きく変わる。</li>
+        <li>木造建築は、部材の交換・修理を重ねて守られてきた。</li>
+      </ul>
+      <div class="tide">
+        <span class="tide-l">満潮</span>
+        <div class="tide-bar"><i></i></div>
+        <span class="tide-r">干潮</span>
+      </div>
+    </div>
+  </article>
+
+  <article class="topic" id="t07">
+    <figure class="media tilt-l" data-zoom>
+      <img src="img/torii-hero.webp" alt="六本柱の大鳥居" loading="lazy">
+      <figcaption>六本柱の大鳥居</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">07</p>
+      <h3><span class="q">Q</span>大鳥居はどうやって立っている？</h3>
+      <ul class="points">
+        <li>大鳥居は<b>主柱2本と控柱4本</b>の「両部鳥居」。</li>
+        <li>柱を地中深く打ち込んで固定するのではなく、<mark>重量と構造で安定</mark>させる。</li>
+        <li>上部には重りとなる石も納められる。ただし「重いほど倒れにくい」と単純には言えず、柱の配置や接地条件も重要。</li>
+      </ul>
+      <div class="pillars" aria-hidden="true">
+        <svg viewBox="0 0 220 96">
+          <rect x="8" y="10" width="204" height="10" rx="5" fill="#2f2a2a"/>
+          <rect x="30" y="28" width="160" height="7" rx="3" fill="var(--c)"/>
+          <g fill="var(--c)"><rect x="66" y="18" width="12" height="70" rx="3"/><rect x="142" y="18" width="12" height="70" rx="3"/></g>
+          <g fill="var(--c)" opacity=".55"><rect x="38" y="52" width="9" height="36" rx="3"/><rect x="97" y="52" width="9" height="36" rx="3"/><rect x="114" y="52" width="9" height="36" rx="3"/><rect x="173" y="52" width="9" height="36" rx="3"/></g>
+          <g fill="var(--c)" opacity=".55"><rect x="38" y="60" width="68" height="5" rx="2.5"/><rect x="114" y="60" width="68" height="5" rx="2.5"/></g>
+          <rect x="4" y="88" width="212" height="4" rx="2" fill="#9cc9dd"/>
+        </svg>
+        <p><b>主柱</b>2本 ＋ <b>控柱</b>4本</p>
+      </div>
+    </div>
+  </article>
+  <div class="sentinel" data-done="ch4"></div>
+</section>
+
+<!-- ===== 第5章 ===== -->
+<section class="chapter" id="ch5" data-chapter="ch5" style="--c:#4f9668;--soft:#e2f0e4">
+  <header class="ch-head">
+    <span class="ch-no"><small>chapter</small>05</span>
+    <h2>毛利元就・三本の矢・厳島の戦い</h2>
+    <span class="ch-icon" data-icon="arrows"></span>
+  </header>
+
+  <article class="topic" id="t08">
+    <figure class="media portrait tilt-l" data-zoom>
+      <img src="img/motonari.webp" alt="毛利元就の肖像画" loading="lazy">
+      <figcaption>毛利元就の肖像画</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">08</p>
+      <h3>毛利元就：<br>小領主から中国地方の覇者へ</h3>
+      <ul class="points">
+        <li><span class="year">1497</span>年生まれ。安芸・吉田を拠点とする毛利家の当主に。</li>
+        <li>大内氏・尼子氏という強豪に囲まれながら、<b>外交・婚姻・戦い</b>を使って勢力を拡大。</li>
+        <li><span class="year">1555</span>年の厳島の戦いが大きな転機になった。</li>
+      </ul>
+      <div class="chips">
+        <span>外交</span><span>婚姻</span><span>戦い</span>
+      </div>
+    </div>
+  </article>
+
+  <article class="topic reverse" id="t09">
+    <figure class="media tilt-r" data-zoom>
+      <img src="img/sanshi.webp" alt="三矢の訓跡の石碑" loading="lazy">
+      <figcaption>三矢の訓跡</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">09</p>
+      <h3>三本の矢：兄弟で家を守る</h3>
+      <div class="bros">
+        <div><small>長男</small><b>隆元</b></div>
+        <div><small>次男</small><b>吉川元春</b></div>
+        <div><small>三男</small><b>小早川隆景</b></div>
+      </div>
+      <ul class="points">
+        <li>三兄弟の結束が毛利家を支えた。</li>
+        <li>「三本の矢を束ねると折れにくい」は後世の逸話だが、元就が結束を説いた<mark>「三子教訓状」は実在</mark>する。</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="topic" id="t10">
+    <figure class="media wide tilt-l" data-zoom>
+      <img src="img/nishikie.webp" alt="厳島の歴史的錦絵" loading="lazy" style="object-position:20% 50%">
+      <figcaption>厳島の歴史的錦絵（合戦図ではありません）</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">10</p>
+      <h3><span class="year big">1555</span>年 厳島の戦い</h3>
+      <ul class="points">
+        <li>毛利元就が<b>陶晴賢</b>の軍を厳島で破った戦い。</li>
+        <li>海と島の地形、<b>水軍</b>を生かした戦いが、その後の勢力拡大につながった。</li>
+      </ul>
+      <p class="caution"><span data-icon="info"></span>この画像は厳島神社の歴史的な錦絵で、合戦図そのものではありません。</p>
+    </div>
+  </article>
+  <div class="sentinel" data-done="ch5"></div>
+</section>
+
+<!-- ===== 第6章 ===== -->
+<section class="chapter" id="ch6" data-chapter="ch6" style="--c:#4a68a8;--soft:#e3e9f6">
+  <header class="ch-head">
+    <span class="ch-no"><small>chapter</small>06</span>
+    <h2>広島城と戦国のその後</h2>
+    <span class="ch-icon" data-icon="castle"></span>
+  </header>
+
+  <article class="topic" id="t11">
+    <figure class="media tilt-l" data-zoom>
+      <img src="img/castle.webp" alt="緑に囲まれた広島城の天守" loading="lazy">
+      <figcaption>広島城（現在の再建天守）</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">11</p>
+      <h3>孫・毛利輝元が広島城を築く</h3>
+      <ul class="points">
+        <li>元就の長男・隆元は早世し、<b>孫の輝元</b>が家を継いだ。</li>
+        <li><span class="year">1589</span>年に広島城の築城を開始。水運に恵まれた<b>太田川河口</b>に城下町が発展した。</li>
+        <li><span class="year">1600</span>年の関ヶ原で西軍が敗れ、毛利家は広島を失って長州へ。</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="topic text-only" id="t12">
+    <div class="body full">
+      <p class="topic-no">12</p>
+      <h3>信長・秀吉・家康と毛利家</h3>
+    </div>
+    <ol class="steps">
+      <li><span class="s-year">1571</span><p>元就は1571年に死去。<b>信長</b>との本格的な対決は孫・輝元の時代。</p></li>
+      <li><span class="s-year">1582</span><p><b>秀吉</b>が備中高松城を水攻め中に本能寺の変。秀吉は毛利と講和して引き返した。</p></li>
+      <li><span class="s-year">1600</span><p>関ヶ原で毛利家は大幅に減封。後の<b>長州藩</b>は幕末に明治維新を推進した。</p></li>
+    </ol>
+  </article>
+  <div class="sentinel" data-done="ch6"></div>
+</section>
+
+<!-- ===== 第7章 ===== -->
+<section class="chapter" id="ch7" data-chapter="ch7" style="--c:#5d6c84;--soft:#e6e9ef">
+  <header class="ch-head">
+    <span class="ch-no"><small>chapter</small>07</span>
+    <h2>阿部正弘・軍都広島・呉</h2>
+    <span class="ch-icon" data-icon="anchor"></span>
+  </header>
+
+  <article class="topic text-only" id="t13">
+    <div class="profile">
+      <div class="profile-badge"><span>福山藩主</span><b>阿部正弘</b><small>老中首座</small></div>
+      <div class="body">
+        <p class="topic-no">13</p>
+        <h3>備後・福山藩の阿部正弘</h3>
+        <ul class="points">
+          <li>福山藩主の阿部正弘は<b>若くして幕府の老中首座</b>に。</li>
+          <li><span class="year">1853</span>年のペリー来航時、対外政策を取りまとめた中心人物。</li>
+          <li>諸大名らから意見を集め、<b>海防強化や人材登用</b>に取り組んだ。</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="topic reverse" id="t14">
+    <figure class="media portrait mono tilt-r" data-zoom>
+      <img src="img/kure.webp" alt="軍艦建造中の歴史写真" loading="lazy">
+      <figcaption>軍艦建造中の歴史写真（艦名は未確認）</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">14</p>
+      <h3>広島は陸軍、呉は海軍の拠点</h3>
+      <div class="vs">
+        <div><small>広島</small><b>陸軍</b><span>第5師団など</span></div>
+        <div><small>呉</small><b>海軍</b><span>鎮守府・造船</span></div>
+      </div>
+      <ul class="points">
+        <li>明治期、広島には陸軍第5師団などの重要施設が置かれた。</li>
+        <li>呉は<span class="year">1889</span>年に鎮守府が開設され、軍艦建造・修理の一大拠点に。</li>
+        <li>戦艦大和は呉で建造され、<span class="year">1941</span>年に完成した。</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="topic text-only qa" id="t15">
+    <div class="body full">
+      <p class="topic-no">15</p>
+      <h3><span class="q">Q</span>広島が「臨時首都」になった？</h3>
+    </div>
+    <div class="qa-grid">
+      <div class="qa-card"><span data-icon="castle"></span><p><span class="year">1894</span>年の日清戦争中、広島城内に<b>大本営</b>が置かれた。</p></div>
+      <div class="qa-card"><span data-icon="building"></span><p>明治天皇が広島に滞在し、<b>臨時の帝国議会</b>も開催。</p></div>
+      <div class="qa-card answer"><span data-icon="check"></span><p><b>正式な遷都ではない</b>が、政治・軍事の中枢機能が一時的に集まった。</p></div>
+    </div>
+  </article>
+  <div class="sentinel" data-done="ch7"></div>
+</section>
+
+<!-- ===== 第8章 ===== -->
+<section class="chapter calm" id="ch8" data-chapter="ch8" style="--c:#8a86a6;--soft:#eeedf4">
+  <header class="ch-head">
+    <span class="ch-no"><small>chapter</small>08</span>
+    <h2>原爆ドームと戦後の復興</h2>
+    <span class="ch-icon" data-icon="flower"></span>
+  </header>
+
+  <article class="topic" id="t16">
+    <figure class="media" data-zoom>
+      <img src="img/dome.webp" alt="青空の下の原爆ドーム" loading="lazy">
+      <figcaption>原爆ドーム</figcaption>
+    </figure>
+    <div class="body">
+      <p class="topic-no">16</p>
+      <h3>なぜ広島に原爆が投下された？</h3>
+      <ul class="points">
+        <li>広島は陸軍の重要拠点で、港湾・工業機能も持つ都市だった。</li>
+        <li>米国の標的選定では軍事的重要性のほか、原爆の効果を測定しやすい市街地の条件も考慮された。</li>
+        <li>1945年8月6日、原爆投下により多数の市民が犠牲になった。</li>
+      </ul>
+      <p class="date-mark"><span>1945</span><b>8.6</b></p>
+    </div>
+  </article>
+  <div class="sentinel" data-done="ch8"></div>
+</section>
+
+<!-- ===== 画像・資料について ===== -->
+<section class="about" id="about">
+  <div class="about-card">
+    <p class="eyebrow">About</p>
+    <h2>画像・資料について</h2>
+    <ul>
+      <li>掲載画像は、すべて提供いただいた実物写真・歴史資料画像です。</li>
+      <li>画像の原著作者・所蔵元・利用条件は個別に未確認のため、外部配布・公開前に確認が必要です。</li>
+      <li>画像の誤認を防ぐため、厳島の錦絵を合戦図とは表記せず、軍艦建造写真も艦名を断定していません。</li>
+    </ul>
+  </div>
+  <a href="#top" class="btn-ghost"><span class="icon" data-icon="up"></span>はじめにもどる</a>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span data-icon="momiji"></span>
+  <p>CitrusApp ／ 広島旅行・歴史ガイド</p>
+</footer>
+
+<!-- ===== モバイル下部ナビ ===== -->
+<nav class="tabbar" aria-label="メニュー">
+  <a href="#top"><span class="icon" data-icon="home"></span>ホーム</a>
+  <a href="#toc"><span class="icon" data-icon="list"></span>もくじ</a>
+  <a href="#timeline"><span class="icon" data-icon="clock"></span>年表</a>
+  <button type="button" data-open="stamps"><span class="icon" data-icon="stamp"></span>スタンプ<em class="tab-badge" id="stampBadge">0</em></button>
+  <a href="#about"><span class="icon" data-icon="info"></span>資料</a>
+</nav>
+
+<!-- ===== スタンプ帳 ===== -->
+<div class="sheet" id="stamps" hidden>
+  <div class="sheet-bg" data-close></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="stampsTitle">
+    <button class="sheet-x" type="button" data-close aria-label="閉じる"><span class="icon" data-icon="x"></span></button>
+    <p class="eyebrow">Stamp rally</p>
+    <h2 id="stampsTitle">れきし旅スタンプ帳</h2>
+    <p class="sheet-lead">章を最後まで読むとスタンプがおされます。</p>
+    <div class="stamp-grid" id="stampGrid"></div>
+    <p class="stamp-msg" id="stampMsg"></p>
+    <button type="button" class="btn-text" id="stampReset">スタンプをリセット</button>
+  </div>
+</div>
+
+<!-- ===== 画像ズーム ===== -->
+<div class="lightbox" id="lightbox" hidden>
+  <button class="sheet-x" type="button" data-close aria-label="閉じる"><span class="icon" data-icon="x"></span></button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
