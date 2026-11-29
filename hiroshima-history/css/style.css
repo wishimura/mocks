@@ -553,3 +553,4 @@ b { font-weight: 700; }
 .why-t { display: flex; align-items: center; gap: 8px; font-weight: 900; font-size: 17px; color: var(--c); }
 .why ul { margin: 0 0 10px; padding: 0; list-style: none; display: grid; gap: 6px; }
 .why li { background: var(--soft); border-radius: 12px; padding: 8px 12px; }
+.body h3 + .chips { margin: -6px 0 16px; }
