@@ -179,8 +179,12 @@
     entries.forEach((e) => {
       if (!e.isIntersecting) return;
       navLinks.forEach((a) => a.classList.toggle('is-active', a.dataset.nav === e.target.id));
-      const active = document.querySelector('.topnav a.is-active');
-      if (active) active.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+      // ヘッダーの章リンクだけを横にずらす（scrollIntoView はページのスクロールを止めてしまうので使わない）
+      const nav = document.querySelector('.topnav');
+      const active = nav && nav.querySelector('a.is-active');
+      if (active && nav.scrollWidth > nav.clientWidth) {
+        nav.scrollLeft = active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
+      }
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('[data-chapter]').forEach((s) => chIO.observe(s));
