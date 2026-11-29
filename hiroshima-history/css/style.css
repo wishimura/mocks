@@ -545,3 +545,11 @@ b { font-weight: 700; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* 大鳥居「なぜ上に石？」 */
+.why { margin-top: 18px; background: #fff; border: 2px dashed color-mix(in srgb, var(--c) 40%, transparent); border-radius: 22px; padding: 18px 20px; font-size: 15px; }
+.why p { margin: 0 0 8px; }
+.why p:last-child { margin-bottom: 0; }
+.why-t { display: flex; align-items: center; gap: 8px; font-weight: 900; font-size: 17px; color: var(--c); }
+.why ul { margin: 0 0 10px; padding: 0; list-style: none; display: grid; gap: 6px; }
+.why li { background: var(--soft); border-radius: 12px; padding: 8px 12px; }
